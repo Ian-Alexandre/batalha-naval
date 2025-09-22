@@ -1,0 +1,8 @@
+# Jogo da Batalha Naval em C — Projeto de Engenharia de Software (Estácio)
+
+Resolvi colocar a mão na massa e desenvolver do zero um pequeno jogo da Batalha Naval em linguagem C, como parte do curso de Engenharia de Software pela Estácio.
+
+Não usei templates prontos nem copiei códigos da internet tudo foi feito com base no que aprendi com a linguagem até aqui: lógica de programação, uso de matrizes, estruturas de repetição, entrada de dados e um pouquinho de aleatoriedade pra deixar o jogo divertido.
+
+Caso queira brincar, jogue o codigo no debug e se divirta!
+> https://www.onlinegdb.com/
